@@ -1,6 +1,4 @@
-Welcome to the projetocos2016-bruna_italo_nicole wiki!
-
-Bem vindo a nosso projeto louco, o pequeno: 
+Bem-vindo ao nosso projeto louco, o pequeno: 
 
 # _I am Jack's lonely house_
 
