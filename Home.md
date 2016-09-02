@@ -6,3 +6,5 @@ Bem vindo a nosso projeto louco, o pequeno:
 
 Essa narrativa interativa conta a história de um pequeno garoto que se nota sozinho trancado em casa, mas logo percebe que talvez não esteja tão sozinho quanto pensa, e sai à procura.
 
+Página do projeto: https://pucspcos.github.io/projetocos2016-bruna_italo_nicole/
+
